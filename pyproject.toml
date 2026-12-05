@@ -42,7 +42,7 @@ dev = [
   "pytest==9.*",
   "pytest-cov==7.*",
   "sybil[pytest]",
-  "ty==1.1.0",
+  "ty==1.2.0",
 ]
 
 [tool.ruff]
